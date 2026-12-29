@@ -1,0 +1,62 @@
+[
+ {
+  "id": "garbage",
+  "name_en": "Garbage accumulation",
+  "name_hi": "कूड़े का ढेर",
+  "visual": true
+ },
+ {
+  "id": "road_damage",
+  "name_en": "Road damage or pothole",
+  "name_hi": "टूटी सड़क या गड्ढा",
+  "visual": true
+ },
+ {
+  "id": "drainage",
+  "name_en": "Drain or sewage problem",
+  "name_hi": "नाली या सीवर की समस्या",
+  "visual": true
+ },
+ {
+  "id": "water_leak",
+  "name_en": "Water leakage",
+  "name_hi": "पानी का रिसाव",
+  "visual": true
+ },
+ {
+  "id": "streetlight",
+  "name_en": "Streetlight not working",
+  "name_hi": "स्ट्रीटलाइट खराब",
+  "visual": true
+ },
+ {
+  "id": "infrastructure",
+  "name_en": "Damaged public property",
+  "name_hi": "टूटी सार्वजनिक संपत्ति",
+  "visual": true
+ },
+ {
+  "id": "no_water",
+  "name_en": "No water supply",
+  "name_hi": "पानी नहीं आ रहा",
+  "visual": false
+ },
+ {
+  "id": "irregular_water",
+  "name_en": "Irregular water supply",
+  "name_hi": "अनियमित जलापूर्ति",
+  "visual": false
+ },
+ {
+  "id": "power_outage",
+  "name_en": "Electricity outage",
+  "name_hi": "बिजली गुल",
+  "visual": false
+ },
+ {
+  "id": "other_service",
+  "name_en": "Other service problem",
+  "name_hi": "अन्य सेवा समस्या",
+  "visual": false
+ }
+]

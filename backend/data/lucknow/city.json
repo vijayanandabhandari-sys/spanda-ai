@@ -1,0 +1,647 @@
+{
+ "id": "lucknow",
+ "name_en": "Lucknow",
+ "name_hi": "लखनऊ",
+ "state_en": "Uttar Pradesh",
+ "state_hi": "उत्तर प्रदेश",
+ "center": [
+  26.8467,
+  80.9462
+ ],
+ "layers": {
+  "boundaries": "boundaries.geojson",
+  "places": "places.geojson",
+  "roads": "roads.geojson"
+ },
+ "boundary_status": {
+  "ward": "unavailable",
+  "municipal": "unavailable",
+  "district": "openstreetmap",
+  "note_en": "No openly licensed map of Nagar Nigam or ward limits was found, so SPANDA does not claim a ward from GPS.",
+  "note_hi": "नगर निगम या वार्ड सीमा का खुला नक्शा नहीं मिला, इसलिए SPANDA GPS से वार्ड का दावा नहीं करता।"
+ },
+ "fallback_authority": "igrs",
+ "authorities": [
+  {
+   "id": "lnn",
+   "name_en": "Lucknow Nagar Nigam",
+   "name_hi": "लखनऊ नगर निगम",
+   "short": "LNN",
+   "kind": "municipal_corporation",
+   "website": "https://lmc.up.nic.in/",
+   "verification": "official_source",
+   "source_url": "https://lmc.up.nic.in/helpline.aspx",
+   "last_verified": "2026-12-29",
+   "departments": [
+    {
+     "id": "lnn-health",
+     "name_en": "Health Department (sanitation)",
+     "name_hi": "स्वास्थ्य विभाग (सफाई)",
+     "verification": "unverified"
+    },
+    {
+     "id": "lnn-general",
+     "name_en": "Control Room",
+     "name_hi": "कंट्रोल रूम",
+     "verification": "official_source"
+    }
+   ],
+   "channels": [
+    {
+     "id": "lnn-whatsapp",
+     "type": "whatsapp",
+     "value": "919219902911",
+     "label_en": "Nagar Nigam WhatsApp",
+     "label_hi": "नगर निगम व्हाट्सऐप",
+     "verification": "official_source",
+     "source_url": "https://lmc.up.nic.in/helpline.aspx",
+     "last_verified": "2026-12-29",
+     "issues_reference": true,
+     "note_en": "WhatsApp opens with the complaint filled in. Attach the photo, press send, and ask for a complaint number.",
+     "note_hi": "व्हाट्सऐप में शिकायत भरी हुई खुलेगी। फोटो जोड़ें, भेजें और शिकायत संख्या माँगें।"
+    },
+    {
+     "id": "lnn-1533",
+     "type": "phone",
+     "value": "1533",
+     "label_en": "Nagar Nigam toll-free 1533",
+     "label_hi": "नगर निगम टोल-फ्री 1533",
+     "verification": "official_source",
+     "source_url": "https://lmc.up.nic.in/helpline.aspx",
+     "last_verified": "2026-12-29",
+     "issues_reference": true,
+     "note_en": "Read out the prepared complaint and ask for the complaint number.",
+     "note_hi": "तैयार शिकायत पढ़कर सुनाएँ और शिकायत संख्या माँगें।"
+    },
+    {
+     "id": "lnn-email",
+     "type": "email",
+     "value": "nnlko@nic.in",
+     "label_en": "Nagar Nigam email",
+     "label_hi": "नगर निगम ईमेल",
+     "verification": "official_source",
+     "source_url": "https://lmc.up.nic.in/helpline.aspx",
+     "last_verified": "2026-12-29",
+     "issues_reference": false
+    },
+    {
+     "id": "lnn-portal",
+     "type": "web_portal",
+     "value": "https://lmc.up.nic.in/",
+     "label_en": "Nagar Nigam online form",
+     "label_hi": "नगर निगम ऑनलाइन फॉर्म",
+     "verification": "official_source",
+     "source_url": "https://lmc.up.nic.in/",
+     "last_verified": "2026-12-29",
+     "issues_reference": true,
+     "note_en": "On the Nagar Nigam site choose “Register a complaint” and paste the prepared text.",
+     "note_hi": "नगर निगम की साइट पर “Register a complaint” चुनें और तैयार शिकायत पेस्ट करें।"
+    }
+   ]
+  },
+  {
+   "id": "jalkal",
+   "name_en": "Jalkal Vibhag, Lucknow Nagar Nigam",
+   "name_hi": "जलकल विभाग, लखनऊ नगर निगम",
+   "short": "Jalkal",
+   "kind": "water_utility",
+   "website": "https://jklmc.gov.in/",
+   "verification": "official_source",
+   "source_url": "https://jklmc.gov.in/",
+   "last_verified": "2026-12-29",
+   "departments": [
+    {
+     "id": "jalkal-control",
+     "name_en": "Control Room",
+     "name_hi": "कंट्रोल रूम",
+     "verification": "official_source"
+    }
+   ],
+   "channels": [
+    {
+     "id": "jalkal-1",
+     "type": "phone",
+     "value": "+918177054003",
+     "label_en": "Jalkal control room",
+     "label_hi": "जलकल कंट्रोल रूम",
+     "verification": "official_source",
+     "source_url": "https://jklmc.gov.in/",
+     "last_verified": "2026-12-29",
+     "issues_reference": true,
+     "note_en": "Read out the prepared complaint and ask for the complaint number.",
+     "note_hi": "तैयार शिकायत पढ़कर सुनाएँ और शिकायत संख्या माँगें।"
+    },
+    {
+     "id": "jalkal-2",
+     "type": "phone",
+     "value": "+918177054010",
+     "label_en": "Jalkal control room (second line)",
+     "label_hi": "जलकल कंट्रोल रूम (दूसरी लाइन)",
+     "verification": "official_source",
+     "source_url": "https://jklmc.gov.in/",
+     "last_verified": "2026-12-29",
+     "issues_reference": true
+    }
+   ]
+  },
+  {
+   "id": "mvvnl",
+   "name_en": "Madhyanchal Vidyut Vitran Nigam (MVVNL)",
+   "name_hi": "मध्यांचल विद्युत वितरण निगम (MVVNL)",
+   "short": "MVVNL",
+   "kind": "electricity_distribution",
+   "website": "https://mvvnl.in/",
+   "verification": "official_source",
+   "source_url": "https://mvvnl.in/",
+   "last_verified": "2026-12-29",
+   "departments": [
+    {
+     "id": "mvvnl-1912",
+     "name_en": "1912 Complaint Centre",
+     "name_hi": "1912 शिकायत केंद्र",
+     "verification": "official_source"
+    }
+   ],
+   "channels": [
+    {
+     "id": "mvvnl-1912",
+     "type": "phone",
+     "value": "1912",
+     "label_en": "Electricity helpline 1912",
+     "label_hi": "बिजली हेल्पलाइन 1912",
+     "verification": "official_source",
+     "source_url": "https://mvvnl.in/",
+     "last_verified": "2026-12-29",
+     "issues_reference": true,
+     "note_en": "The fastest route for an outage. Keep your consumer number ready and ask for the complaint number.",
+     "note_hi": "बिजली जाने पर सबसे तेज़ तरीका। उपभोक्ता संख्या तैयार रखें और शिकायत संख्या माँगें।"
+    },
+    {
+     "id": "mvvnl-portal",
+     "type": "web_portal",
+     "value": "https://1912.uppcl.org/",
+     "label_en": "1912 online complaint",
+     "label_hi": "1912 ऑनलाइन शिकायत",
+     "verification": "official_source",
+     "source_url": "https://mvvnl.in/",
+     "last_verified": "2026-12-29",
+     "requires": [
+      "mobile_otp"
+     ],
+     "issues_reference": true,
+     "note_en": "Sign in with the OTP sent to your mobile, then paste the prepared text.",
+     "note_hi": "मोबाइल पर आए OTP से लॉगिन करें, फिर तैयार शिकायत पेस्ट करें।"
+    },
+    {
+     "id": "mvvnl-email",
+     "type": "email",
+     "value": "1912@mvvnl.org",
+     "label_en": "MVVNL email",
+     "label_hi": "MVVNL ईमेल",
+     "verification": "secondary_source",
+     "source_url": "https://www.freepressjournal.in/india/uttar-pradesh-news-1912-electricity-complaint-call-center-in-lucknows-husainganj-down-for-2-hours-services-restored-after-bsnl-intervention",
+     "last_verified": "2026-12-29",
+     "issues_reference": false,
+     "note_en": "For an outage, call 1912 as well. Email is slower.",
+     "note_hi": "बिजली गुल हो तो 1912 पर कॉल भी करें। ईमेल में समय लगता है।"
+    },
+    {
+     "id": "mvvnl-whatsapp",
+     "type": "whatsapp",
+     "value": "917669003409",
+     "label_en": "MVVNL WhatsApp",
+     "label_hi": "MVVNL व्हाट्सऐप",
+     "verification": "official_source",
+     "source_url": "https://mvvnl.in/",
+     "last_verified": "2026-12-29",
+     "issues_reference": true,
+     "note_en": "This is an automated chat. If it does not accept the text, call 1912.",
+     "note_hi": "यह स्वचालित चैट है। संदेश स्वीकार न हो तो 1912 पर कॉल करें।"
+    },
+    {
+     "id": "mvvnl-tollfree",
+     "type": "phone",
+     "value": "18004101912",
+     "label_en": "MVVNL toll-free",
+     "label_hi": "MVVNL टोल-फ्री",
+     "verification": "official_source",
+     "source_url": "https://mvvnl.in/",
+     "last_verified": "2026-12-29",
+     "issues_reference": true
+    }
+   ]
+  },
+  {
+   "id": "uppwd",
+   "name_en": "Public Works Department, Uttar Pradesh",
+   "name_hi": "लोक निर्माण विभाग, उत्तर प्रदेश",
+   "short": "PWD",
+   "kind": "state_road_agency",
+   "website": "https://uppwd.gov.in/",
+   "verification": "official_source",
+   "source_url": "https://umd.nic.in/uppwd",
+   "last_verified": "2026-12-29",
+   "departments": [
+    {
+     "id": "uppwd-hq",
+     "name_en": "Lucknow division",
+     "name_hi": "लखनऊ खंड",
+     "verification": "unverified"
+    }
+   ],
+   "channels": [
+    {
+     "id": "uppwd-igrs",
+     "type": "web_portal",
+     "value": "https://jansunwai.up.nic.in/",
+     "label_en": "Jansunwai (IGRS), addressed to PWD",
+     "label_hi": "जनसुनवाई (IGRS), PWD के लिए",
+     "verification": "official_source",
+     "source_url": "https://upite.gov.in/Pages/cmhelpline.aspx",
+     "last_verified": "2026-12-29",
+     "requires": [
+      "mobile_otp",
+      "captcha"
+     ],
+     "issues_reference": true,
+     "note_en": "Needs your mobile number, a CAPTCHA and an OTP. Only you can complete these. Keep the reference number it gives you.",
+     "note_hi": "मोबाइल नंबर, कैप्चा और OTP चाहिए। ये केवल आप ही भर सकते हैं। मिलने वाली संदर्भ संख्या संभालकर रखें।"
+    },
+    {
+     "id": "uppwd-hq-phone",
+     "type": "phone",
+     "value": "+915222235315",
+     "label_en": "PWD headquarters",
+     "label_hi": "PWD मुख्यालय",
+     "verification": "official_source",
+     "source_url": "https://umd.nic.in/uppwd",
+     "last_verified": "2026-12-29",
+     "issues_reference": false
+    },
+    {
+     "id": "uppwd-tollfree",
+     "type": "phone",
+     "value": "18001215707",
+     "label_en": "PWD toll-free",
+     "label_hi": "PWD टोल-फ्री",
+     "verification": "secondary_source",
+     "source_url": "https://m.indiacustomercare.com/pwd-department-uttar-pradesh-contact-no",
+     "last_verified": "2026-12-29",
+     "issues_reference": true
+    }
+   ]
+  },
+  {
+   "id": "nhai",
+   "name_en": "National Highways Authority of India",
+   "name_hi": "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण",
+   "short": "NHAI",
+   "kind": "national_road_agency",
+   "website": "https://nhai.gov.in/",
+   "verification": "official_source",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2310140",
+   "last_verified": "2026-12-29",
+   "departments": [
+    {
+     "id": "nhai-1033",
+     "name_en": "1033 Highway Helpline",
+     "name_hi": "1033 राजमार्ग हेल्पलाइन",
+     "verification": "official_source"
+    }
+   ],
+   "channels": [
+    {
+     "id": "nhai-1033",
+     "type": "phone",
+     "value": "1033",
+     "label_en": "National Highway helpline 1033",
+     "label_hi": "राष्ट्रीय राजमार्ग हेल्पलाइन 1033",
+     "verification": "official_source",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2310140",
+     "last_verified": "2026-12-29",
+     "issues_reference": true
+    },
+    {
+     "id": "nhai-app",
+     "type": "web_portal",
+     "value": "https://apps.apple.com/in/app/rajmargyatra/id6449488412",
+     "label_en": "Rajmargyatra app",
+     "label_hi": "राजमार्गयात्रा ऐप",
+     "verification": "official_source",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1945405",
+     "last_verified": "2026-12-29",
+     "issues_reference": true,
+     "note_en": "NHAI's own app. It accepts photos and tracks the complaint.",
+     "note_hi": "NHAI का अपना ऐप। इसमें फोटो जुड़ती है और शिकायत ट्रैक होती है।"
+    }
+   ]
+  },
+  {
+   "id": "lda",
+   "name_en": "Lucknow Development Authority",
+   "name_hi": "लखनऊ विकास प्राधिकरण",
+   "short": "LDA",
+   "kind": "development_authority",
+   "website": "https://ldalucknow.in/",
+   "verification": "official_source",
+   "source_url": "https://ldalucknow.in/",
+   "last_verified": "2026-12-29",
+   "departments": [
+    {
+     "id": "lda-helpline",
+     "name_en": "Helpline",
+     "name_hi": "हेल्पलाइन",
+     "verification": "official_source"
+    }
+   ],
+   "channels": [
+    {
+     "id": "lda-helpline",
+     "type": "phone",
+     "value": "180018005000",
+     "label_en": "LDA helpline",
+     "label_hi": "LDA हेल्पलाइन",
+     "verification": "official_source",
+     "source_url": "https://ldalucknow.in/",
+     "last_verified": "2026-12-29",
+     "issues_reference": false
+    }
+   ]
+  },
+  {
+   "id": "cantt",
+   "name_en": "Lucknow Cantonment Board",
+   "name_hi": "लखनऊ छावनी परिषद",
+   "short": "Cantt",
+   "kind": "cantonment_board",
+   "website": "https://lucknow.cantt.gov.in/",
+   "verification": "official_source",
+   "source_url": "https://lucknow.cantt.gov.in/",
+   "last_verified": "2026-12-29",
+   "departments": [],
+   "channels": [
+    {
+     "id": "cantt-portal",
+     "type": "web_portal",
+     "value": "https://echhawani.gov.in/",
+     "label_en": "eChhawani grievance portal",
+     "label_hi": "ई-छावनी शिकायत पोर्टल",
+     "verification": "official_source",
+     "source_url": "https://mod.gov.in/dod/sites/default/files/2023-01/doc_2_26423.pdf",
+     "last_verified": "2026-12-29",
+     "issues_reference": true,
+     "note_en": "Choose Lucknow as your cantonment, then paste the prepared text.",
+     "note_hi": "छावनी में लखनऊ चुनें, फिर तैयार शिकायत पेस्ट करें।"
+    },
+    {
+     "id": "cantt-phone",
+     "type": "phone",
+     "value": "+915222480037",
+     "label_en": "eChhawani helpline (10 am to 5 pm)",
+     "label_hi": "ई-छावनी हेल्पलाइन (सुबह 10 से शाम 5)",
+     "verification": "official_source",
+     "source_url": "https://lucknow.cantt.gov.in/",
+     "last_verified": "2026-12-29",
+     "issues_reference": false
+    }
+   ]
+  },
+  {
+   "id": "igrs",
+   "name_en": "Jansunwai / IGRS, Government of Uttar Pradesh",
+   "name_hi": "जनसुनवाई / IGRS, उत्तर प्रदेश सरकार",
+   "short": "IGRS",
+   "kind": "state_grievance_system",
+   "website": "https://jansunwai.up.nic.in/",
+   "verification": "official_source",
+   "source_url": "https://upite.gov.in/Pages/cmhelpline.aspx",
+   "last_verified": "2026-12-29",
+   "departments": [],
+   "channels": [
+    {
+     "id": "igrs-portal",
+     "type": "web_portal",
+     "value": "https://jansunwai.up.nic.in/",
+     "label_en": "Jansunwai (IGRS) portal",
+     "label_hi": "जनसुनवाई (IGRS) पोर्टल",
+     "verification": "official_source",
+     "source_url": "https://upite.gov.in/Pages/cmhelpline.aspx",
+     "last_verified": "2026-12-29",
+     "requires": [
+      "mobile_otp",
+      "captcha"
+     ],
+     "issues_reference": true,
+     "note_en": "Needs your mobile number, a CAPTCHA and an OTP. Only you can complete these. Keep the reference number it gives you.",
+     "note_hi": "मोबाइल नंबर, कैप्चा और OTP चाहिए। ये केवल आप ही भर सकते हैं। मिलने वाली संदर्भ संख्या संभालकर रखें।"
+    },
+    {
+     "id": "igrs-1076",
+     "type": "phone",
+     "value": "1076",
+     "label_en": "CM Helpline 1076",
+     "label_hi": "मुख्यमंत्री हेल्पलाइन 1076",
+     "verification": "official_source",
+     "source_url": "https://upite.gov.in/Pages/cmhelpline.aspx",
+     "last_verified": "2026-12-29",
+     "issues_reference": true
+    },
+    {
+     "id": "igrs-email",
+     "type": "email",
+     "value": "jansunwai-up@gov.in",
+     "label_en": "State grievance cell email",
+     "label_hi": "राज्य जनसुनवाई ईमेल",
+     "verification": "official_source",
+     "source_url": "https://varanasi.nic.in/?p=2866",
+     "last_verified": "2026-12-29",
+     "issues_reference": false,
+     "note_en": "No verified complaint email was found for this department, so this goes to the state grievance cell. It may ask you to use the Jansunwai portal.",
+     "note_hi": "इस विभाग का पुष्ट शिकायत ईमेल नहीं मिला, इसलिए यह राज्य जनसुनवाई को जाता है। वे आपको पोर्टल पर भेज सकते हैं।"
+    }
+   ]
+  }
+ ],
+ "routing": {
+  "garbage": {
+   "candidates": [
+    {
+     "authority": "lnn",
+     "department": "lnn-health",
+     "confidence": 0.9,
+     "reason_en": "Nagar Nigam handles garbage and street cleaning inside city limits.",
+     "reason_hi": "शहर की सीमा में कूड़ा और सफाई नगर निगम का काम है।"
+    }
+   ]
+  },
+  "drainage": {
+   "question": {
+    "id": "drain_type",
+    "text_en": "Which one is it?",
+    "text_hi": "यह कौन-सा है?",
+    "options": [
+     {
+      "id": "surface",
+      "label_en": "Open drain (naali), waterlogging or missing cover",
+      "label_hi": "खुली नाली, जलभराव या गायब ढक्कन",
+      "authority": "lnn"
+     },
+     {
+      "id": "sewer",
+      "label_en": "Sewer line or sewage from a manhole",
+      "label_hi": "सीवर लाइन या मैनहोल से गंदा पानी",
+      "authority": "jalkal"
+     }
+    ]
+   },
+   "candidates": [
+    {
+     "authority": "lnn",
+     "department": "lnn-general",
+     "confidence": 0.55,
+     "reason_en": "Nagar Nigam handles street drains.",
+     "reason_hi": "सड़क की नालियाँ नगर निगम देखता है।"
+    },
+    {
+     "authority": "jalkal",
+     "department": "jalkal-control",
+     "confidence": 0.45,
+     "reason_en": "Jalkal runs the sewer network.",
+     "reason_hi": "सीवर नेटवर्क जलकल चलाता है।"
+    }
+   ]
+  },
+  "water_leak": {
+   "candidates": [
+    {
+     "authority": "jalkal",
+     "department": "jalkal-control",
+     "confidence": 0.85,
+     "reason_en": "Jalkal runs the city's water supply lines.",
+     "reason_hi": "शहर की पानी की लाइनें जलकल चलाता है।"
+    }
+   ]
+  },
+  "no_water": {
+   "candidates": [
+    {
+     "authority": "jalkal",
+     "department": "jalkal-control",
+     "confidence": 0.88,
+     "reason_en": "Jalkal runs the city's water supply.",
+     "reason_hi": "शहर की जलापूर्ति जलकल चलाता है।"
+    }
+   ]
+  },
+  "irregular_water": {
+   "candidates": [
+    {
+     "authority": "jalkal",
+     "department": "jalkal-control",
+     "confidence": 0.88,
+     "reason_en": "Jalkal runs the city's water supply.",
+     "reason_hi": "शहर की जलापूर्ति जलकल चलाता है।"
+    }
+   ]
+  },
+  "power_outage": {
+   "candidates": [
+    {
+     "authority": "mvvnl",
+     "department": "mvvnl-1912",
+     "confidence": 0.95,
+     "reason_en": "MVVNL distributes electricity in Lucknow.",
+     "reason_hi": "लखनऊ में बिजली वितरण MVVNL करता है।"
+    }
+   ]
+  },
+  "streetlight": {
+   "candidates": [
+    {
+     "authority": "lnn",
+     "department": "lnn-general",
+     "confidence": 0.8,
+     "reason_en": "Nagar Nigam maintains most city streetlights.",
+     "reason_hi": "शहर की ज़्यादातर स्ट्रीटलाइट नगर निगम देखता है।"
+    },
+    {
+     "authority": "lda",
+     "department": null,
+     "confidence": 0.2,
+     "reason_en": "LDA maintains lights in colonies it has not handed over yet.",
+     "reason_hi": "जो कॉलोनियाँ LDA ने अभी सौंपी नहीं हैं, वहाँ लाइटें LDA देखता है।"
+    }
+   ]
+  },
+  "infrastructure": {
+   "candidates": [
+    {
+     "authority": "lnn",
+     "department": "lnn-general",
+     "confidence": 0.6,
+     "reason_en": "Nagar Nigam maintains most public property in the city.",
+     "reason_hi": "शहर की ज़्यादातर सार्वजनिक संपत्ति नगर निगम देखता है।"
+    },
+    {
+     "authority": "lda",
+     "department": null,
+     "confidence": 0.25,
+     "reason_en": "LDA maintains some parks and colonies.",
+     "reason_hi": "कुछ पार्क और कॉलोनियाँ LDA देखता है।"
+    }
+   ]
+  },
+  "other_service": {
+   "candidates": [
+    {
+     "authority": "igrs",
+     "department": null,
+     "confidence": 0.5,
+     "reason_en": "The state grievance portal forwards complaints to the right department.",
+     "reason_hi": "राज्य का जनसुनवाई पोर्टल शिकायत सही विभाग तक भेजता है।"
+    }
+   ]
+  },
+  "road_damage": {
+   "resolver": "road_owner",
+   "question": {
+    "id": "road_owner",
+    "text_en": "Do you know who maintains this road? A signboard nearby often says.",
+    "text_hi": "क्या आप जानते हैं यह सड़क कौन देखता है? पास के बोर्ड पर अक्सर लिखा होता है।",
+    "options": [
+     {
+      "id": "lnn",
+      "label_en": "Colony road or lane (Nagar Nigam)",
+      "label_hi": "कॉलोनी की सड़क या गली (नगर निगम)",
+      "authority": "lnn"
+     },
+     {
+      "id": "uppwd",
+      "label_en": "Main road with a PWD (लो.नि.वि.) board",
+      "label_hi": "PWD (लो.नि.वि.) बोर्ड वाली मुख्य सड़क",
+      "authority": "uppwd"
+     },
+     {
+      "id": "nhai",
+      "label_en": "National highway",
+      "label_hi": "राष्ट्रीय राजमार्ग",
+      "authority": "nhai"
+     },
+     {
+      "id": "lda",
+      "label_en": "LDA colony not yet handed over",
+      "label_hi": "LDA कॉलोनी, अभी सौंपी नहीं गई",
+      "authority": "lda"
+     },
+     {
+      "id": "unknown",
+      "label_en": "I don't know",
+      "label_hi": "मुझे नहीं पता",
+      "authority": "igrs"
+     }
+    ]
+   },
+   "candidates": []
+  }
+ }
+}

@@ -1,0 +1,449 @@
+{
+ "verification": "secondary_source",
+ "source_url": "https://en.wikipedia.org/wiki/Lucknow_Municipal_Corporation",
+ "official_reference": "https://lmc.up.nic.in/pdf/Corporator_2023_2027_sapath_date_26_05_2023_Main_List.pdf",
+ "last_verified": "2026-12-29",
+ "note": "Names only, transliterated spellings. No boundary geometry is available.",
+ "wards": [
+  {
+   "number": 1,
+   "name": "Shraddhya Atal Bihari Vajpayee"
+  },
+  {
+   "number": 2,
+   "name": "Sharda Nagar - II"
+  },
+  {
+   "number": 3,
+   "name": "Ibrahimpur - II"
+  },
+  {
+   "number": 4,
+   "name": "Ibrahimpur - I"
+  },
+  {
+   "number": 5,
+   "name": "Raja Bijli Pasi - II"
+  },
+  {
+   "number": 6,
+   "name": "Raja Bijli Pasi - I"
+  },
+  {
+   "number": 7,
+   "name": "Lal Ji Tandon"
+  },
+  {
+   "number": 8,
+   "name": "Ambedkar Nagar"
+  },
+  {
+   "number": 9,
+   "name": "Kalyan Singh"
+  },
+  {
+   "number": 10,
+   "name": "Sarojini Nagar - I"
+  },
+  {
+   "number": 11,
+   "name": "Shaheed Bhagat Singh - II"
+  },
+  {
+   "number": 12,
+   "name": "Kharagapur Sarsava"
+  },
+  {
+   "number": 13,
+   "name": "Shaheed Bhagat Singh - I"
+  },
+  {
+   "number": 14,
+   "name": "Bharwara Malhaur"
+  },
+  {
+   "number": 15,
+   "name": "Lal Bahadur Shastri - I"
+  },
+  {
+   "number": 16,
+   "name": "Faizullaganj - IV"
+  },
+  {
+   "number": 17,
+   "name": "Vikramaditya - Mahatma Gandhi"
+  },
+  {
+   "number": 18,
+   "name": "Sarojini Nagar - II"
+  },
+  {
+   "number": 19,
+   "name": "Sharda Nagar - I"
+  },
+  {
+   "number": 20,
+   "name": "New Haiderganj - III"
+  },
+  {
+   "number": 21,
+   "name": "Malviya Nagar"
+  },
+  {
+   "number": 22,
+   "name": "Jankipuram - III"
+  },
+  {
+   "number": 23,
+   "name": "Gurunanak Nagar"
+  },
+  {
+   "number": 24,
+   "name": "Saadatganj"
+  },
+  {
+   "number": 25,
+   "name": "Babu Kunj Bihari - Omnagar"
+  },
+  {
+   "number": 26,
+   "name": "Aishbagh"
+  },
+  {
+   "number": 27,
+   "name": "Balaganj"
+  },
+  {
+   "number": 28,
+   "name": "Rammohan Rai"
+  },
+  {
+   "number": 29,
+   "name": "Kharika - II"
+  },
+  {
+   "number": 30,
+   "name": "Kharika - I"
+  },
+  {
+   "number": 31,
+   "name": "Jankipuram - I"
+  },
+  {
+   "number": 32,
+   "name": "Alamnagar"
+  },
+  {
+   "number": 33,
+   "name": "Lalkuan"
+  },
+  {
+   "number": 34,
+   "name": "Hazratganj - Ramtirth"
+  },
+  {
+   "number": 35,
+   "name": "Hind Nagar"
+  },
+  {
+   "number": 36,
+   "name": "Kesari Kheda"
+  },
+  {
+   "number": 37,
+   "name": "Gomti Nagar"
+  },
+  {
+   "number": 38,
+   "name": "Kanhaiya - Madhavpur - II"
+  },
+  {
+   "number": 39,
+   "name": "New Haiderganj - II"
+  },
+  {
+   "number": 40,
+   "name": "Indira Priyadarshini"
+  },
+  {
+   "number": 41,
+   "name": "Ram Ji Lal - Sardar Patel Nagar"
+  },
+  {
+   "number": 42,
+   "name": "Shankarpurva - II"
+  },
+  {
+   "number": 43,
+   "name": "Ismailganj - II"
+  },
+  {
+   "number": 44,
+   "name": "Faizullaganj - II"
+  },
+  {
+   "number": 45,
+   "name": "Guru Govind Singh"
+  },
+  {
+   "number": 46,
+   "name": "Kunwar Jyoti Prasad"
+  },
+  {
+   "number": 47,
+   "name": "Daliganj - Niralanagar"
+  },
+  {
+   "number": 48,
+   "name": "Faizullaganj - I"
+  },
+  {
+   "number": 49,
+   "name": "Mahakavi Jai Shankar Prasad"
+  },
+  {
+   "number": 50,
+   "name": "Chinhat - I"
+  },
+  {
+   "number": 51,
+   "name": "Ismailganj - I"
+  },
+  {
+   "number": 52,
+   "name": "Kanhaiya - Madhavpur - I"
+  },
+  {
+   "number": 53,
+   "name": "Mahanagar"
+  },
+  {
+   "number": 54,
+   "name": "Geetapalli"
+  },
+  {
+   "number": 55,
+   "name": "Rani Laxmi Bai"
+  },
+  {
+   "number": 56,
+   "name": "Vidyavati - II"
+  },
+  {
+   "number": 57,
+   "name": "Babu Banarsi Das"
+  },
+  {
+   "number": 58,
+   "name": "Moti Lal Nehru - Chandra Bhanu Gupta Nagar"
+  },
+  {
+   "number": 59,
+   "name": "Colvin College - Nishatganj"
+  },
+  {
+   "number": 60,
+   "name": "Vidyavati - III"
+  },
+  {
+   "number": 61,
+   "name": "Tilak Nagar - Kundari Rakabganj"
+  },
+  {
+   "number": 62,
+   "name": "Rafi Ahmed Kidwai"
+  },
+  {
+   "number": 63,
+   "name": "Ayodhya Das - II"
+  },
+  {
+   "number": 64,
+   "name": "Vidyavati - I"
+  },
+  {
+   "number": 65,
+   "name": "Chitragupta Nagar"
+  },
+  {
+   "number": 66,
+   "name": "Chinhat - II"
+  },
+  {
+   "number": 67,
+   "name": "Lala Lajpat Rai"
+  },
+  {
+   "number": 68,
+   "name": "Babu Jagjivan Ram"
+  },
+  {
+   "number": 69,
+   "name": "J.C. Bose"
+  },
+  {
+   "number": 70,
+   "name": "Paper Mill Colony"
+  },
+  {
+   "number": 71,
+   "name": "Mankameshwar Mandir"
+  },
+  {
+   "number": 72,
+   "name": "Shankarpurva - III"
+  },
+  {
+   "number": 73,
+   "name": "Faizullaganj - III"
+  },
+  {
+   "number": 74,
+   "name": "Jankipuram - II"
+  },
+  {
+   "number": 75,
+   "name": "Bhartendu Harishchandra"
+  },
+  {
+   "number": 76,
+   "name": "Rajiv Gandhi - I"
+  },
+  {
+   "number": 77,
+   "name": "Maithilisharan Gupta"
+  },
+  {
+   "number": 78,
+   "name": "Labour Colony"
+  },
+  {
+   "number": 79,
+   "name": "Rajajipuram"
+  },
+  {
+   "number": 80,
+   "name": "Indira Nagar"
+  },
+  {
+   "number": 81,
+   "name": "Mallahi Tola - II"
+  },
+  {
+   "number": 82,
+   "name": "Triveni Nagar"
+  },
+  {
+   "number": 83,
+   "name": "New Haiderganj - I"
+  },
+  {
+   "number": 84,
+   "name": "Kadam Rasool"
+  },
+  {
+   "number": 85,
+   "name": "Mallahi Tola - I"
+  },
+  {
+   "number": 86,
+   "name": "Lohia Nagar"
+  },
+  {
+   "number": 87,
+   "name": "Gola Ganj"
+  },
+  {
+   "number": 88,
+   "name": "Bashiratganj - Ganeshganj"
+  },
+  {
+   "number": 89,
+   "name": "Sheetla Devi"
+  },
+  {
+   "number": 90,
+   "name": "Rajendra Nagar"
+  },
+  {
+   "number": 91,
+   "name": "Vivekanand Puri"
+  },
+  {
+   "number": 92,
+   "name": "Shankarpurva - I"
+  },
+  {
+   "number": 93,
+   "name": "Husainabad"
+  },
+  {
+   "number": 94,
+   "name": "Daulatganj"
+  },
+  {
+   "number": 95,
+   "name": "Maulvi Ganj"
+  },
+  {
+   "number": 96,
+   "name": "Lal Bahadur Shastri - II"
+  },
+  {
+   "number": 97,
+   "name": "Gadhi Pir Khan"
+  },
+  {
+   "number": 98,
+   "name": "Yadunath Sanyal - Nazarbagh"
+  },
+  {
+   "number": 99,
+   "name": "Acharya Narendra Dev"
+  },
+  {
+   "number": 100,
+   "name": "Rajiv Gandhi - II"
+  },
+  {
+   "number": 101,
+   "name": "Amberganj"
+  },
+  {
+   "number": 102,
+   "name": "Maulana Kalbe Abid"
+  },
+  {
+   "number": 103,
+   "name": "Mashakganj - Wazirganj"
+  },
+  {
+   "number": 104,
+   "name": "Yahiaganj - Netaji Subhash Chandra Bose"
+  },
+  {
+   "number": 105,
+   "name": "Kashmiri Mohalla"
+  },
+  {
+   "number": 106,
+   "name": "Chowk - Bazar Kali Ji"
+  },
+  {
+   "number": 107,
+   "name": "Raja Bazar"
+  },
+  {
+   "number": 108,
+   "name": "Bhawaniganj"
+  },
+  {
+   "number": 109,
+   "name": "Aliganj"
+  },
+  {
+   "number": 110,
+   "name": "Ayodhya Das - I"
+  }
+ ]
+}

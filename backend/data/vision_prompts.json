@@ -1,0 +1,9 @@
+{
+  "garbage": ["a pile of garbage dumped on the roadside", "garbage and plastic waste scattered on a street", "an overflowing garbage bin with trash around it", "a heap of household waste next to a road", "litter and rubbish on the ground"],
+  "road_damage": ["a pothole in the road", "a damaged road with broken asphalt", "a large pothole filled with water on a street", "cracked and crumbling road surface", "a dirt road full of potholes"],
+  "drainage": ["an open manhole without a cover", "a broken or sunken manhole cover on a street", "a manhole cover or drain grate in the road", "sewage overflowing onto a street", "a blocked open drain with dirty black water", "a waterlogged street flooded with drain water"],
+  "water_leak": ["water leaking from a broken pipe", "a burst water pipeline spraying water", "water gushing out of a cracked pipe in the ground", "a leaking pipe joint with water dripping"],
+  "streetlight": ["a street light pole", "a broken street lamp", "a street light that is switched off at night", "a damaged lamp post beside a road"],
+  "infrastructure": ["a broken public bench in a park", "a damaged footpath with broken paving tiles", "a broken railing or guard rail beside a road", "a damaged bus shelter", "a broken park fence or public structure", "a fallen or bent road sign"],
+  "none": ["a portrait photo of a person", "a photo of an animal", "a photo of food", "the inside of a house or office", "a product photo on a plain background", "a screenshot or a document with text", "a book or magazine cover", "a clean road in good condition", "a landscape with trees, mountains or sky", "a car, truck or machine", "a drawing or graphic illustration", "people sitting in a restaurant"]
+}

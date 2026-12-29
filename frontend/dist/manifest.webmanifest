@@ -1,0 +1,2 @@
+{"name":"SPANDA AI","short_name":"SPANDA","description":"One photo. One action. Better cities.","start_url":"/","display":"standalone","background_color":"#0b4a4f","theme_color":"#0b4a4f",
+"icons":[{"src":"/icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
