@@ -4,6 +4,12 @@ One photo. One action. Better cities. Pilot city: Lucknow.
 
 A citizen takes a photo or describes a problem. SPANDA recognises the issue, finds the place, works out which office is responsible, writes the complaint in Hindi and English, and takes the citizen to that office's official channel. It then tracks what happens.
 
+## Demo
+
+- Concept film (1 min 49 s): https://drive.google.com/file/d/1qW8pKivMncz6qmE2gayI5MapA5QIQF2g/view. Animated, with some scenes marked as an illustrative future outcome. It is not a screen recording of the app.
+- Pitch deck: [docs/hackathon/SPANDA_AI_HackUP2026_deck.pdf](docs/hackathon/SPANDA_AI_HackUP2026_deck.pdf)
+- To see the working app, run `./run.sh` and open http://localhost:8000/demo for the five labelled demonstrations.
+
 ## Run it
 
 Needs Python 3.11 or newer. The web interface is already built, so Node is not required.
